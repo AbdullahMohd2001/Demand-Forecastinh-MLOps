@@ -1,0 +1,8 @@
+# Environments
+venv/
+__pycache__/
+.pytest_cache/
+
+# Local MLflow Tracking
+mlruns/
+mlflow.db
